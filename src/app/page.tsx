@@ -83,12 +83,12 @@ export default function Home() {
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 to-slate-800 text-white">
         <Image
           alt="대상다이브스 브랜드 이미지"
-          className="absolute inset-0 h-full w-full object-cover opacity-20"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"
           height={1080}
           src="https://en.daesangdives.com/SkinImg/brand_bn2.jpg"
           width={1920}
         />
-        <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
+        <div className="relative z-10 mx-auto max-w-6xl px-6 py-20 md:py-28">
           <Image
             alt="대상다이브스 로고"
             className="h-8 w-auto"
@@ -110,7 +110,7 @@ export default function Home() {
             </a>
             <a
               className="rounded-lg border border-white/60 px-5 py-3 text-sm font-semibold hover:bg-white/10"
-              href="#products"
+              href="#inquiry"
             >
               제품 제안 요청
             </a>
